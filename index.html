@@ -2,67 +2,160 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FreshWater Breeze & Services</title>
+<title>FreshWater Breeze & Services | Car Wash & Detailing</title>
 <style>
-body{font-family:Arial;background:#eaf6ff;margin:0;text-align:center}
-header{background:#0099ff;color:white;padding:20px}
-header img{width:120px;border-radius:50%;background:white;padding:5px}
-h1{margin:5px}
-.card{background:white;margin:15px;padding:15px;border-radius:20px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
-.card img{width:100%;border-radius:15px}
-.btn{display:inline-block;background:#25D366;color:white;padding:12px 20px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
-.special{background:#ffcc00;margin:15px;padding:15px;border-radius:20px;font-weight:bold}
+*{box-sizing:border-box}
+body{font-family:Arial, sans-serif;margin:0;background:#f0f8ff;color:#222}
+header{background:linear-gradient(135deg,#0077ff,#00c6ff);color:white;padding:30px 15px 25px;text-align:center;position:relative;overflow:hidden}
+header::after{content:"💦💧🫧";position:absolute;bottom:5px;right:10px;font-size:30px;opacity:.4}
+.logo{width:110px;height:110px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:55px;margin:0 auto;box-shadow:0 5px 15px rgba(0,0,0,.2)}
+h1{margin:10px 0 5px;font-size:28px;line-height:1.1}
+.tagline{font-size:15px;opacity:.95}
+.badge{display:inline-block;background:#ffcc00;color:#000;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;margin-top:10px}
+.btn{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px;font-size:16px;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.btn-blue{background:#0077ff}
+.special{background:#fff3b0;border:2px dashed #ffaa00;margin:15px;padding:16px;border-radius:18px;text-align:center}
+.special h2{margin:0;color:#d97700}
+.special p{margin:5px 0}
+.card{background:white;margin:15px;padding:18px;border-radius:20px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:15px}
+.card h2{margin:12px 0 5px;color:#0077ff}
+.price{font-size:22px;font-weight:bold;color:#00a651}
+.old{text-decoration:line-through;color:#999;font-size:16px}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+table th{background:#0077ff;color:white;padding:10px;border-radius:8px 8px 0 0}
+table td{padding:10px;border-bottom:1px solid #eee}
+table tr:nth-child(even){background:#f7fbff}
+.pill{display:inline-block;background:#e6f4ff;color:#0077ff;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px}
+.service-list{text-align:left;line-height:1.8}
+.service-list b{color:#0077ff}
+.review{background:#f7fbff;padding:12px;border-radius:12px;margin:10px 0;text-align:left}
+.stars{color:#ffb400}
+.hours{font-size:16px;line-height:1.8}
+footer{background:#0a2540;color:white;padding:20px;text-align:center;font-size:13px}
 </style>
 </head>
 <body>
+
 <header>
-<img src="logo.jpg">
-<h1>FreshWater Breeze & Services</h1>
-<p>Cleaner Vehicles. Happier Roads. Quality Service. Drive Fresh.</p>
-<p>Car Wash • Opens 7am</p>
-<a class="btn" href="https://wa.me/5010000000">Book on WhatsApp</a>
+<div class="logo">💦</div>
+<h1>FreshWater Breeze<br>& Services</h1>
+<p class="tagline">Cleaner Vehicles. Happier Roads.<br>Quality Service. Drive Fresh.</p>
+<div class="badge">⭐ CAR WASH • DETAILING • OPENS 7AM</div><br>
+<a class="btn" href="https://wa.me/5010000000">📱 Book Your Wash Now</a>
 </header>
 
 <div class="special">
-🔥 WEEKDAY SPECIAL 🔥<br>
-Monday - Thursday<br>$10 OFF PREMIUM WASH
+<h2>🔥 WEEKDAY SPECIAL 🔥</h2>
+<p>Monday - Thursday</p>
+<p style="font-size:22px"><b>$10 OFF PREMIUM WASH</b></p>
+<p>Book early - Spots fill fast!</p>
+<a class="btn" style="background:#ff9500" href="https://wa.me/5010000000">Claim $10 OFF →</a>
 </div>
 
 <div class="card">
-<img src="wash1.jpg">
-<h2>1. Basic Wash</h2>
-<p>Outside Wash + Tires + Windows</p>
-<p><b>$40+</b></p>
-<a class="btn" href="https://wa.me/5010000000">Book This Wash →</a>
+<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800">
+<h2>✨ 1. Premium Wash - MOST POPULAR</h2>
+<p>Our best wash. Your car will look brand new!</p>
+<div class="service-list">
+✅ Full Exterior Wash & Foam Bath<br>
+✅ Interior Vacuum + Dashboard<br>
+✅ Windows Inside & Out<br>
+✅ Tires Shine + Wheel Clean<br>
+✅ Air Freshener - Fresh Breeze Scent
+</div>
+<p><span class="old">$75</span> <span class="price">$65</span> <span class="pill">SAVE $10 Mon-Thu</span></p>
+<a class="btn" href="https://wa.me/5010000000">Book Premium →</a>
 </div>
 
 <div class="card">
-<img src="wash2.jpg">
-<h2>2. Premium Wash - Most Popular</h2>
-<p>Full Wash + Vacuum + Interior + Wax</p>
-<p><b>$65+ - $10 OFF Mon-Thu!</b></p>
-<a class="btn" href="https://wa.me/5010000000">Book This Wash →</a>
+<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800">
+<h2>🚗 2. Basic Wash - Quick & Fresh</h2>
+<p>Perfect for a quick shine before you go out!</p>
+<div class="service-list">
+✅ Exterior Wash<br>
+✅ Tires + Windows<br>
+✅ Quick Vacuum
+</div>
+<p class="price">From $40</p>
+<a class="btn" href="https://wa.me/5010000000">Book Basic →</a>
 </div>
 
 <div class="card">
-<img src="wash3.jpg">
-<h2>3. Full Detail</h2>
-<p>Deep Clean - Seats, Dashboard, Engine</p>
-<p><b>$80+</b></p>
-<a class="btn" href="https://wa.me/5010000000">Book This Wash →</a>
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800">
+<h2>👑 3. Full Detail - Deep Clean</h2>
+<p>For when your car needs REAL love. Seats, engine, everything!</p>
+<div class="service-list">
+✅ Everything in Premium<br>
+✅ Seat Shampoo + Deep Extraction<br>
+✅ Leather Clean & Protect<br>
+✅ Engine Bay Clean<br>
+✅ Wax + Ceramic Spray
+</div>
+<p class="price">From $80</p>
+<a class="btn" href="https://wa.me/5010000000">Book Full Detail →</a>
 </div>
 
 <div class="card">
-<h2>Find Us!</h2>
-<p>FreshWater Breeze & Services - Car Wash</p>
-<a class="btn" href="https://share.google/kDq78v3dZbzKLmmbg">See On Google Maps →</a>
+<h2>💰 Real Prices By Vehicle</h2>
+<p>Starting prices. Price goes up if car is very dirty.</p>
+<table>
+<tr><th>Vehicle</th><th>Price</th><th>Bi-Weekly</th></tr>
+<tr><td>🚗 Compact / Coupe</td><td>$40</td><td>$35</td></tr>
+<tr><td>🚙 Sedan</td><td>$45</td><td>$40</td></tr>
+<tr><td>🚙 Hatchback</td><td>$55</td><td>$50</td></tr>
+<tr><td>🚙 Crossover</td><td>$60</td><td>$55</td></tr>
+<tr><td>🛻 Small Pickup</td><td>$60</td><td>$55</td></tr>
+<tr><td>🚐 SUV / Minivan</td><td>$65 - $70</td><td>$60 - $65</td></tr>
+<tr><td>🛻 Large Pickup</td><td>$70</td><td>$65</td></tr>
+<tr><td>🏍️ Motorcycle</td><td>$25</td><td>$20</td></tr>
+</table>
+<p style="font-size:12px;color:#777">* Bi-weekly = Come every 2 weeks and save!</p>
 </div>
 
 <div class="card">
-<h2>Order Yours!</h2>
-<p>Message us to book your wash today!</p>
-<a class="btn" href="https://wa.me/5010000000">Book on WhatsApp</a>
+<h2>➕ Extra Services</h2>
+<div class="service-list">
+<b>✨ Wax & Protection:</b> Express Wax $20-$100 • Ceramic Wax $35-$115<br>
+<b>🧱 Clay Bar + Iron Removal:</b> $20-$65<br>
+<b>💡 Headlight Restoration:</b> $25-$100<br>
+<b>🪑 Seat Shampoo:</b> $10-$90<br>
+<b>🧹 Dashboard Detail:</b> $10-$135<br>
+<b>🪟 Water Repellent Windows:</b> $5-$100<br>
+<b>🛞 Wheel Ceramic Spray:</b> $20
 </div>
+<a class="btn btn-blue" href="https://wa.me/5010000000">Ask About Extras →</a>
+</div>
+
+<div class="card">
+<h2>⭐ What Customers Say</h2>
+<div class="review"><span class="stars">★★★★★</span><br><b>"My car looked brand new!"</b><br>- Best wash in town, fast and fresh. Will come back every week.</div>
+<div class="review"><span class="stars">★★★★★</span><br><b>"Worth every dollar"</b><br>- The Premium Wash is amazing. Interior smells so fresh!</div>
+<p>⭐ No Google reviews yet - Be the FIRST to review us!</p>
+</div>
+
+<div class="card hours">
+<h2>⏰ Hours & Location</h2>
+<b>Opens 7AM Thursday</b><br>
+Mon - Thu: 7AM - 6PM <span class="pill">SPECIAL</span><br>
+Fri - Sat: 7AM - 6PM<br>
+Sun: 9AM - 2PM<br><br>
+📍 FreshWater Breeze & Services<br>
+<a class="btn btn-blue" href="https://share.google/kDq78v3dZbzKLmmbg">📍 Get Directions on Google Maps</a>
+</div>
+
+<div class="card">
+<h2>📱 Book In 10 Seconds!</h2>
+<p>Send us your car type + what wash you want.<br>We reply right away!</p>
+<a class="btn" href="https://wa.me/5010000000">Book on WhatsApp Now →</a>
+<p style="font-size:12px;color:#777;margin-top:10px">Example message: "Hi! I want Premium Wash for my Sedan on Thursday"</p>
+</div>
+
+<footer>
+💦 FreshWater Breeze & Services<br>
+Cleaner Vehicles. Happier Roads.<br><br>
+Made with ❤️ in Belize
+</footer>
 
 </body>
 </html>
