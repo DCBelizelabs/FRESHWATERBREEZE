@@ -1,161 +1,237 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FreshWater Breeze & Services | Car Wash & Detailing</title>
+<title>FreshWater Breeze & Services | Car Wash | Belize</title>
 <style>
-*{box-sizing:border-box}
-body{font-family:Arial, sans-serif;margin:0;background:#f0f8ff;color:#222}
-header{background:linear-gradient(135deg,#0077ff,#00c6ff);color:white;padding:30px 15px 25px;text-align:center;position:relative;overflow:hidden}
-header::after{content:"💦💧🫧";position:absolute;bottom:5px;right:10px;font-size:30px;opacity:.4}
-.logo{width:110px;height:110px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:55px;margin:0 auto;box-shadow:0 5px 15px rgba(0,0,0,.2)}
-h1{margin:10px 0 5px;font-size:28px;line-height:1.1}
-.tagline{font-size:15px;opacity:.95}
-.badge{display:inline-block;background:#ffcc00;color:#000;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;margin-top:10px}
-.btn{display:inline-block;background:#25D366;color:white;padding:14px 26px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:12px;font-size:16px;box-shadow:0 4px 10px rgba(0,0,0,.2)}
-.btn-blue{background:#0077ff}
-.special{background:#fff3b0;border:2px dashed #ffaa00;margin:15px;padding:16px;border-radius:18px;text-align:center}
-.special h2{margin:0;color:#d97700}
-.special p{margin:5px 0}
-.card{background:white;margin:15px;padding:18px;border-radius:20px;box-shadow:0 4px 12px rgba(0,0,0,.08)}
-.card img{width:100%;height:180px;object-fit:cover;border-radius:15px}
-.card h2{margin:12px 0 5px;color:#0077ff}
-.price{font-size:22px;font-weight:bold;color:#00a651}
-.old{text-decoration:line-through;color:#999;font-size:16px}
-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
-table th{background:#0077ff;color:white;padding:10px;border-radius:8px 8px 0 0}
-table td{padding:10px;border-bottom:1px solid #eee}
-table tr:nth-child(even){background:#f7fbff}
-.pill{display:inline-block;background:#e6f4ff;color:#0077ff;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px}
-.service-list{text-align:left;line-height:1.8}
-.service-list b{color:#0077ff}
-.review{background:#f7fbff;padding:12px;border-radius:12px;margin:10px 0;text-align:left}
-.stars{color:#ffb400}
-.hours{font-size:16px;line-height:1.8}
-footer{background:#0a2540;color:white;padding:20px;text-align:center;font-size:13px}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+  body{background:#eaf6ff;color:#333}
+  header{background:linear-gradient(135deg,#0077ff,#00c6ff,#00e5ff);color:white;text-align:center;padding:30px 20px 40px}
+  .logo{font-size:48px;font-weight:900;letter-spacing:1px;text-shadow:3px 3px 0 #fff, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff;color:#0077ff;line-height:1}
+  .logo-sub{font-family:cursive;font-size:32px;color:#0077ff;background:white;display:inline-block;padding:2px 20px;border-radius:20px;margin-top:5px}
+  .owner{margin-top:15px;font-size:20px;font-weight:bold}
+  header p{font-size:18px;margin-top:10px}
+  .btn{display:inline-block;background:white;color:#0077ff;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:10px 5px}
+  .btn-green{background:#25D366;color:white}
+  .btn-yellow{background:#ffcc00;color:#000}
+  section{max-width:1000px;margin:auto;padding:30px 20px}
+  h2{text-align:center;color:#0077ff;margin-bottom:20px;font-size:30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+  .card img{width:100%;height:280px;object-fit:cover}
+  .card div{padding:15px}
+  .card h3{color:#0077ff}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;text-align:center}
+  .service{background:white;padding:20px;border-radius:15px;font-weight:bold}
+  .price-box{background:white;padding:20px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1);margin-bottom:20px}
+  table{width:100%;border-collapse:collapse;margin-top:10px}
+  table th{background:#0077ff;color:white;padding:10px;text-align:left}
+  table td{padding:10px;border-bottom:1px solid #eee}
+  table tr:nth-child(even){background:#f7fbff}
+  form{background:white;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+  input,select,textarea{width:100%;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:10px;font-size:16px}
+  button{width:100%;background:#0077ff;color:white;border:none;padding:15px;border-radius:30px;font-size:18px;font-weight:bold;cursor:pointer}
+  footer{background:#0a2540;color:white;text-align:center;padding:25px}
+  .special{background:#ffcc00;text-align:center;padding:20px;border-radius:15px;margin-bottom:20px}
+  .special h2{color:#000;margin-bottom:5px}
+  .bubble{position:fixed;bottom:-100px;font-size:35px;z-index:-1;opacity:0.5;pointer-events:none;animation:floatUp linear infinite}
+  @keyframes floatUp{to{transform:translateY(-120vh) rotate(20deg)}}
+  .drop{position:fixed;top:-20px;width:10px;height:15px;border-radius:50%;z-index:-1;opacity:0.6;pointer-events:none;animation:fall linear infinite}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
 </style>
 </head>
 <body>
-
 <header>
-<div class="logo">💦</div>
-<h1>FreshWater Breeze<br>& Services</h1>
-<p class="tagline">Cleaner Vehicles. Happier Roads.<br>Quality Service. Drive Fresh.</p>
-<div class="badge">⭐ CAR WASH • DETAILING • OPENS 7AM</div><br>
-<a class="btn" href="https://wa.me/5010000000">📱 Book Your Wash Now</a>
+  <div class="logo">💦 FRESHWATER<br>BREEZE 💦</div>
+  <div class="logo-sub">FreshWater Breeze & Services</div>
+  <div class="owner">Cleaner Vehicles. Happier Roads.</div>
+  <p>Quality Service. Drive Fresh. || Car Wash & Detailing</p>
+  <a class="btn btn-yellow" href="#prices">See Prices ↓</a>
+  <a class="btn btn-green" href="https://wa.me/5010000000">Book On WhatsApp</a>
 </header>
 
-<div class="special">
-<h2>🔥 WEEKDAY SPECIAL 🔥</h2>
-<p>Monday - Thursday</p>
-<p style="font-size:22px"><b>$10 OFF PREMIUM WASH</b></p>
-<p>Book early - Spots fill fast!</p>
-<a class="btn" style="background:#ff9500" href="https://wa.me/5010000000">Claim $10 OFF →</a>
-</div>
+<section>
+  <div class="special">
+    <h2>🔥 WEEKDAY SPECIAL 🔥</h2>
+    <p style="font-size:20px;font-weight:bold">Monday - Thursday<br>$10 OFF PREMIUM WASH</p>
+    <p>Premium was $75 - Now $65!</p>
+  </div>
+  <h2>About FreshWater Breeze</h2>
+  <p style="text-align:center;font-size:18px;line-height:1.6">Hi, welcome to <b>FreshWater Breeze & Services</b>! We specialize in car wash & detailing - from a quick fresh wash to a full deep detail. Tell us your car type and we will make it shine like new!</p>
+</section>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800">
-<h2>✨ 1. Premium Wash - MOST POPULAR</h2>
-<p>Our best wash. Your car will look brand new!</p>
-<div class="service-list">
-✅ Full Exterior Wash & Foam Bath<br>
-✅ Interior Vacuum + Dashboard<br>
-✅ Windows Inside & Out<br>
-✅ Tires Shine + Wheel Clean<br>
-✅ Air Freshener - Fresh Breeze Scent
-</div>
-<p><span class="old">$75</span> <span class="price">$65</span> <span class="pill">SAVE $10 Mon-Thu</span></p>
-<a class="btn" href="https://wa.me/5010000000">Book Premium →</a>
-</div>
+<section>
+  <h2>What We Do</h2>
+  <div class="services">
+    <div class="service">🚗 Basic Wash</div>
+    <div class="service">✨ Premium Wash</div>
+    <div class="service">👑 Full Detail</div>
+    <div class="service">💎 Ceramic Wax</div>
+    <div class="service">🪑 Seat Shampoo</div>
+    <div class="service">💡 Headlight Restoration</div>
+    <div class="service">🧱 Clay Bar & Iron Removal</div>
+    <div class="service">✨ Customized Car Services</div>
+  </div>
+</section>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800">
-<h2>🚗 2. Basic Wash - Quick & Fresh</h2>
-<p>Perfect for a quick shine before you go out!</p>
-<div class="service-list">
-✅ Exterior Wash<br>
-✅ Tires + Windows<br>
-✅ Quick Vacuum
-</div>
-<p class="price">From $40</p>
-<a class="btn" href="https://wa.me/5010000000">Book Basic →</a>
-</div>
+<section>
+  <h2>Our Work - Real FreshWater Breeze Jobs</h2>
+  <p style="text-align:center;margin-bottom:20px">See more on Google: <a href="https://share.google/kDq78v3dZbzKLmmbg">FreshWater Breeze & Services</a></p>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800">
+      <div><h3>Premium Wash - Most Popular</h3><p>Foam bath + Hand wash + Vacuum + Dashboard + Windows + Tire shine. <b>$65 (Save $10 Mon-Thu!)</b></p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800">
+      <div><h3>Basic Wash - Quick & Fresh</h3><p>Exterior wash + Tires + Windows + Quick vacuum. <b>From $40</b></p></div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800">
+      <div><h3>Full Detail - Like New!</h3><p>Seat shampoo + Leather clean + Engine bay + Wax + Ceramic spray. <b>From $80</b></p></div>
+    </div>
+  </div>
+</section>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800">
-<h2>👑 3. Full Detail - Deep Clean</h2>
-<p>For when your car needs REAL love. Seats, engine, everything!</p>
-<div class="service-list">
-✅ Everything in Premium<br>
-✅ Seat Shampoo + Deep Extraction<br>
-✅ Leather Clean & Protect<br>
-✅ Engine Bay Clean<br>
-✅ Wax + Ceramic Spray
-</div>
-<p class="price">From $80</p>
-<a class="btn" href="https://wa.me/5010000000">Book Full Detail →</a>
-</div>
+<section id="prices">
+  <h2>💰 FreshWater Breeze Prices</h2>
 
-<div class="card">
-<h2>💰 Real Prices By Vehicle</h2>
-<p>Starting prices. Price goes up if car is very dirty.</p>
-<table>
-<tr><th>Vehicle</th><th>Price</th><th>Bi-Weekly</th></tr>
-<tr><td>🚗 Compact / Coupe</td><td>$40</td><td>$35</td></tr>
-<tr><td>🚙 Sedan</td><td>$45</td><td>$40</td></tr>
-<tr><td>🚙 Hatchback</td><td>$55</td><td>$50</td></tr>
-<tr><td>🚙 Crossover</td><td>$60</td><td>$55</td></tr>
-<tr><td>🛻 Small Pickup</td><td>$60</td><td>$55</td></tr>
-<tr><td>🚐 SUV / Minivan</td><td>$65 - $70</td><td>$60 - $65</td></tr>
-<tr><td>🛻 Large Pickup</td><td>$70</td><td>$65</td></tr>
-<tr><td>🏍️ Motorcycle</td><td>$25</td><td>$20</td></tr>
-</table>
-<p style="font-size:12px;color:#777">* Bi-weekly = Come every 2 weeks and save!</p>
-</div>
+  <div class="price-box">
+    <h3 style="color:#0077ff">🚗 Car Wash Prices - Starting Prices</h3>
+    <table>
+      <tr><th>Vehicle</th><th>Price</th><th>Bi-Weekly</th></tr>
+      <tr><td>🏍️ Motorcycle</td><td><b>$25</b></td><td>$20</td></tr>
+      <tr><td>🚗 Compact / Coupe</td><td><b>$40</b></td><td>$35</td></tr>
+      <tr><td>🚙 Sedan</td><td><b>$45</b></td><td>$40</td></tr>
+      <tr><td>🚙 Hatchback</td><td><b>$55</b></td><td>$50</td></tr>
+      <tr><td>🚙 Crossover</td><td><b>$60</b></td><td>$55</td></tr>
+      <tr><td>🛻 Small Pickup</td><td><b>$60</b></td><td>$55</td></tr>
+      <tr><td>🚐 SUV / Minivan</td><td><b>$65 - $70</b></td><td>$60 - $65</td></tr>
+      <tr><td>🛻 Large Pickup</td><td><b>$70</b></td><td>$65</td></tr>
+    </table>
+  </div>
 
-<div class="card">
-<h2>➕ Extra Services</h2>
-<div class="service-list">
-<b>✨ Wax & Protection:</b> Express Wax $20-$100 • Ceramic Wax $35-$115<br>
-<b>🧱 Clay Bar + Iron Removal:</b> $20-$65<br>
-<b>💡 Headlight Restoration:</b> $25-$100<br>
-<b>🪑 Seat Shampoo:</b> $10-$90<br>
-<b>🧹 Dashboard Detail:</b> $10-$135<br>
-<b>🪟 Water Repellent Windows:</b> $5-$100<br>
-<b>🛞 Wheel Ceramic Spray:</b> $20
-</div>
-<a class="btn btn-blue" href="https://wa.me/5010000000">Ask About Extras →</a>
-</div>
+  <div class="price-box">
+    <h3 style="color:#0077ff">✨ Wax & Protection</h3>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Express Wax</td><td><b>$20 - $100</b></td></tr>
+      <tr><td>Ceramic Sealant</td><td><b>$25 - $105</b></td></tr>
+      <tr><td>High Quality Wax</td><td><b>$30 - $110</b></td></tr>
+      <tr><td>Ceramic Wax</td><td><b>$35 - $115</b></td></tr>
+    </table>
+  </div>
 
-<div class="card">
-<h2>⭐ What Customers Say</h2>
-<div class="review"><span class="stars">★★★★★</span><br><b>"My car looked brand new!"</b><br>- Best wash in town, fast and fresh. Will come back every week.</div>
-<div class="review"><span class="stars">★★★★★</span><br><b>"Worth every dollar"</b><br>- The Premium Wash is amazing. Interior smells so fresh!</div>
-<p>⭐ No Google reviews yet - Be the FIRST to review us!</p>
-</div>
+  <div class="price-box">
+    <h3 style="color:#0077ff">🧱 Decontamination, Wheels & Scratches</h3>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Clay Bar</td><td><b>$20 - $65</b></td></tr>
+      <tr><td>Iron Removal</td><td><b>$20 - $65</b></td></tr>
+      <tr><td>Minor Scratch Repair</td><td><b>$10 - $40</b></td></tr>
+      <tr><td>Wheel Ceramic Spray</td><td><b>$20</b></td></tr>
+      <tr><td>Exhaust Tip Cleaning</td><td><b>$5 - $30</b></td></tr>
+      <tr><td>Tree Sap Removal</td><td><b>$15</b></td></tr>
+    </table>
+  </div>
 
-<div class="card hours">
-<h2>⏰ Hours & Location</h2>
-<b>Opens 7AM Thursday</b><br>
-Mon - Thu: 7AM - 6PM <span class="pill">SPECIAL</span><br>
-Fri - Sat: 7AM - 6PM<br>
-Sun: 9AM - 2PM<br><br>
-📍 FreshWater Breeze & Services<br>
-<a class="btn btn-blue" href="https://share.google/kDq78v3dZbzKLmmbg">📍 Get Directions on Google Maps</a>
-</div>
+  <div class="price-box">
+    <h3 style="color:#0077ff">💡 Lights & Interior</h3>
+    <table>
+      <tr><th>Service</th><th>Price</th></tr>
+      <tr><td>Headlight Restoration</td><td><b>$25 - $100</b></td></tr>
+      <tr><td>Headlight Cleaning</td><td><b>$7 - $28</b></td></tr>
+      <tr><td>Fabric Mats & Floors Shampoo</td><td><b>$5 - $30</b></td></tr>
+      <tr><td>Dashboard Scrubbing</td><td><b>$10 - $135</b></td></tr>
+      <tr><td>Dashboard Protective Coating</td><td><b>$5 - $70</b></td></tr>
+      <tr><td>Pedal Scrubbing</td><td><b>$5</b></td></tr>
+      <tr><td>Seat Shampoo / Extraction</td><td><b>$10 - $90</b></td></tr>
+      <tr><td>Leather Seat Cleaning</td><td><b>$10 - $90</b></td></tr>
+      <tr><td>Gunk & Grime Removal</td><td><b>$5 - $200</b></td></tr>
+      <tr><td>Water Repellent On Windows</td><td><b>$5 - $100</b></td></tr>
+    </table>
+  </div>
 
-<div class="card">
-<h2>📱 Book In 10 Seconds!</h2>
-<p>Send us your car type + what wash you want.<br>We reply right away!</p>
-<a class="btn" href="https://wa.me/5010000000">Book on WhatsApp Now →</a>
-<p style="font-size:12px;color:#777;margin-top:10px">Example message: "Hi! I want Premium Wash for my Sedan on Thursday"</p>
-</div>
+  <div class="price-box" style="text-align:center;background:#fff8e0;border:2px dashed #ffaa00">
+    <h3 style="color:#d97700">👑 FreshWater Breeze VIP</h3>
+    <p><b>Silver:</b> Bi-Weekly - Save $5 Every Wash + Skip The Line</p>
+    <p><b>GOLD:</b> 4 Washes = 5th FREE + Free Wax Monthly + Birthday FREE Wash 🎂</p>
+  </div>
+</section>
+
+<section>
+  <h2>📅 Book Your Wash at FreshWater Breeze</h2>
+  <form onsubmit="bookNow(event)">
+    <label>Your Name</label>
+    <input id="name" required placeholder="e.g. Devon Castillo">
+    <label>Phone / WhatsApp</label>
+    <input id="phone" required placeholder="e.g. 636-1678">
+    <label>What Wash Do You Want?</label>
+    <select id="type">
+      <option>Premium Wash - $65 ($10 OFF Mon-Thu)</option>
+      <option>Basic Wash - From $40</option>
+      <option>Full Detail - From $80</option>
+      <option>Wax / Ceramic Wax</option>
+      <option>Seat Shampoo / Interior</option>
+      <option>Headlight Restoration</option>
+      <option>Other / Ask Price</option>
+    </select>
+    <label>Wash Date</label>
+    <input id="date" type="date" required>
+    <label>What Car Do You Have?</label>
+    <textarea id="details" rows="4" placeholder="e.g. White Sedan, very dirty, need Premium Wash..."></textarea>
+    <button type="submit">Send Booking to FreshWater Breeze on WhatsApp →</button>
+  </form>
+</section>
+
+<section style="text-align:center">
+  <h2>Visit FreshWater Breeze</h2>
+  <p><b>📍 FreshWater Breeze & Services</b></p>
+  <p>📞 WhatsApp: 501-000-0000</p>
+  <p>🕒 Opens 7AM | Mon - Thu: 7AM - 6PM ($10 OFF!) | Fri - Sat: 7AM - 6PM | Sun: 9AM - 2PM</p>
+  <a class="btn btn-green" href="https://wa.me/5010000000">Message FreshWater Breeze</a>
+  <a class="btn" href="https://share.google/kDq78v3dZbzKLmmbg">Find Us On Google Maps</a>
+</section>
 
 <footer>
-💦 FreshWater Breeze & Services<br>
-Cleaner Vehicles. Happier Roads.<br><br>
-Made with ❤️ in Belize
+  <p>© 2026 FreshWater Breeze & Services - Car Wash & Detailing - Belize.</p>
+  <p>💦 FreshWater Breeze - Cleaner Vehicles. Happier Roads.</p>
 </footer>
 
+<script>
+function bookNow(e){
+  e.preventDefault();
+  var name=document.getElementById('name').value;
+  var phone=document.getElementById('phone').value;
+  var type=document.getElementById('type').value;
+  var date=document.getElementById('date').value;
+  var details=document.getElementById('details').value;
+  var msg="Hi FreshWater Breeze! 💦 My name is "+name+". I want to book a "+type+" for "+date+" . Details: "+details+". My number is "+phone;
+  window.open("https://wa.me/5010000000?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+<script>
+  var bubbles = ['💦','🫧','💧','💦','🫧','💧'];
+  bubbles.forEach(function(b, i){
+    var el = document.createElement('div');
+    el.className = 'bubble';
+    el.innerHTML = b;
+    el.style.left = (i * 15 + 5) + '%';
+    el.style.animationDuration = (25 + i*2) + 's';
+    el.style.animationDelay = (i*1.5) + 's';
+    document.body.appendChild(el);
+  });
+  var colors = ['#0077ff','#00c6ff','#00e5ff','#7CFC00','#ffcc00','#ffffff'];
+  for(var i=0; i<40; i++){
+    var c = document.createElement('div');
+    c.className = 'drop';
+    c.style.left = Math.random()*100 + '%';
+    c.style.background = colors[i % colors.length];
+    c.style.animationDuration = (12 + Math.random()*12) + 's';
+    c.style.animationDelay = (Math.random()*3) + 's';
+    document.body.appendChild(c);
+  }
+</script>
 </body>
 </html>
