@@ -54,16 +54,31 @@ header{margin:0; padding:0; width:100%; background:none;}
 </header>
 
 <section>
- <div style="display:flex;gap:10px;padding:0 10px;margin-bottom:20px;width:100%;box-sizing:border-box;">
-  <div style="flex:1;min-width:0;">
-    <img src="flyer.png" style="width:100%;height:220px;object-fit:cover;border-radius:15px;display:block;">
-  </div>
-  <div style="flex:1;min-width:0;">
-    <img src="fleet1.png" style="width:100%;height:220px;object-fit:cover;border-radius:15px;display:block;">
-  </div>
-  <div style="flex:1;min-width:0;">
-    <img src="new.png" style="width:100%;height:220px;object-fit:cover;border-radius:15px;display:block;">
-  </div>
+<style>
+.pic-box{
+  display:flex;
+  gap:8px;
+  padding:10px;
+}
+.pic-box img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pic-box img:hover{
+  transform:scale(1.08);
+  box-shadow:0 10px 25px rgba(0,0,0,0.35);
+  z-index:2;
+}
+</style>
+
+<div class="pic-box">
+<img src="flyer.png">
+<img src="fleet1.png">
+<img src="new.png">
+</div>
 </div>
 </div>
 </div>
